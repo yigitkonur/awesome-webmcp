@@ -40,6 +40,7 @@
 - [Juggernaath/WebMCP](https://github.com/Juggernaath/WebMCP) - Browser automation platform exposing 14+ MCP tools (navigate, click, type, screenshot, fill forms, manage tabs). Includes task recording, scraping, and playback.
 - [victorzxj/webmcp-adapter](https://github.com/victorzxj/webmcp-adapter) - Universal adapter exposing frontend page actions as WebMCP tools with auto-discovery, schema generation, and [Service Worker](https://github.com/webmachinelearning/webmcp/blob/main/docs/service-workers.md) governance.
 - [6missedcalls/openclaw-webmcp-skill](https://github.com/6missedcalls/openclaw-webmcp-skill) - OpenClaw skill enabling AI agents to discover and invoke [`navigator.modelContext`](https://github.com/webmachinelearning/webmcp/issues/24) tools without DOM scraping.
+- [zraisan/deputy](https://github.com/zraisan/deputy) - Chrome extension and local MCP server that adds the declarative WebMCP attributes to a page's existing forms so Chromium generates the tool schemas, builds tools from ARIA widgets where there is no form, and exposes them to any MCP client from the user's logged-in Chrome.
 
 ## CMS & Platform Integrations
 
