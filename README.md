@@ -1,6 +1,6 @@
 # Awesome WebMCP
 
-> A curated list of resources for WebMCP — the W3C web standard that lets websites expose structured tools to AI agents via `navigator.modelContext`.
+> A curated list of resources for WebMCP â€” the W3C web standard that lets websites expose structured tools to AI agents via `navigator.modelContext`.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Chrome 146+](https://img.shields.io/badge/Chrome-146+-blue.svg)](https://developer.chrome.com/blog/webmcp-epp)
@@ -82,9 +82,11 @@
 
 ## Analysis & Readiness Tools
 
-- [AI Agent Readiness Scanner](https://scanner.v1be.codes) ([source](https://github.com/ckorhonen/ai-agent-scanner)) - Free tool to score any website's AI agent readiness across 6 categories: WebMCP support, semantic HTML, structured data, llms.txt, crawlability, and content quality. Returns a grade (A–F), a 5-level readiness label (Invisible → AI-Native), per-check fix instructions with code examples, and supports side-by-side competitor comparison.
+- [AI Agent Readiness Scanner](https://scanner.v1be.codes) ([source](https://github.com/ckorhonen/ai-agent-scanner)) - Free tool to score any website's AI agent readiness across 6 categories: WebMCP support, semantic HTML, structured data, llms.txt, crawlability, and content quality. Returns a grade (Aâ€“F), a 5-level readiness label (Invisible â†’ AI-Native), per-check fix instructions with code examples, and supports side-by-side competitor comparison.
 
 ## Reference
+
+- [WebMCPly MCP Directory](https://webmcply.com/mcp-directory) - Searchable directory of MCP servers for AI agents organized by category, capability, and setup details.
 
 Deep-dive material lives in [docs/](docs/): [Specification](docs/specification.md) | [API reference](docs/api-reference.md) | [Security](docs/security.md) | [Articles & talks](docs/reading.md) | [Community](docs/community.md) | [Key people](docs/key-people.md)
 
