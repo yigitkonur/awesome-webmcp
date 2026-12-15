@@ -1,10 +1,13 @@
 # API Quick Reference
 
+> **Current state (Dec 2026):** Chrome's origin trial (149+) exposes `document.modelContext`, and the example below matches it. `navigator.modelContext`, `provideContext()`, `unregisterTool()` and `clearContext()` come from earlier drafts and are not in Chrome. The spec has since moved tool *registration* to `window.toolManager.registerTool()` ([#416](https://github.com/webmachinelearning/webmcp/pull/416)), with `document.modelContext` keeping `getTools()` / `executeTool()`; this is behind the `WebMCPv2` flag in Canary.
+
 ### [Imperative API](https://webmachinelearning.github.io/webmcp)
 
 ```javascript
 // Register a tool (#15)
-navigator.modelContext.registerTool({
+const controller = new AbortController();
+await document.modelContext.registerTool({
   name: "searchFlights",
   description: "Search for available flights between two airports",
   inputSchema: {
@@ -21,14 +24,14 @@ navigator.modelContext.registerTool({
     const results = await searchFlightsAPI(origin, destination, date);
     return { content: [{ type: "text", text: JSON.stringify(results) }] };
   }
-});
+}, { signal: controller.signal });
 
-// Replace all tools (#15)
-navigator.modelContext.provideContext({ tools: [/* ... */] });
+// Remove the tool
+controller.abort();
 
-// Remove tools
-navigator.modelContext.unregisterTool("searchFlights");
-navigator.modelContext.clearContext();
+// List and call tools (what an agent does)
+const [tool] = await document.modelContext.getTools();
+const result = await document.modelContext.executeTool(tool, { origin: "LHR", destination: "JFK", date: "2027-01-10" });
 ```
 
 ### [Declarative API](https://github.com/webmachinelearning/webmcp/pull/76)
