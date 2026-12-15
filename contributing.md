@@ -6,7 +6,7 @@ Please note that this project is released with a [Contributor Code of Conduct](h
 
 Ensure your pull request adheres to the following guidelines:
 
-- **WebMCP only.** Only submit resources directly about the WebMCP browser standard (`navigator.modelContext` API or `toolname`/`tooldescription` HTML attributes). Do not submit general server-side MCP resources.
+- **WebMCP only.** Only submit resources directly about the WebMCP browser standard (`document.modelContext` API, formerly `navigator.modelContext`, or `toolname`/`tooldescription` HTML attributes). Do not submit general server-side MCP resources.
 - **Quality bar.** The project should have a README, contain actual code or meaningful documentation, and provide value to the WebMCP community.
 - **One link per pull request.** If you want to add multiple entries, send separate PRs so they can be reviewed independently.
 - **Format.** Use the format `- [Name](url) - Description ending with a period.` Descriptions should be concise (one sentence) and not include promotional language.

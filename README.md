@@ -1,6 +1,6 @@
 # Awesome WebMCP
 
-> A curated list of resources for WebMCP — the W3C web standard that lets websites expose structured tools to AI agents via `navigator.modelContext`.
+> A curated list of resources for WebMCP — the W3C web standard that lets websites expose structured tools to AI agents via `document.modelContext`.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Chrome 146+](https://img.shields.io/badge/Chrome-146+-blue.svg)](https://developer.chrome.com/blog/webmcp-epp)
@@ -90,7 +90,7 @@ Deep-dive material lives in [docs/](docs/): [Specification](docs/specification.m
 
 ## Contributing
 
-See [contributing.md](contributing.md) for guidelines. Only submit resources **directly about the WebMCP browser standard** (`navigator.modelContext` API or `toolname`/`tooldescription` HTML attributes). Do not submit general server-side MCP resources. (Follow [awesome-list standards](https://github.com/sindresorhus/awesome) for entry quality.)
+See [contributing.md](contributing.md) for guidelines. Only submit resources **directly about the WebMCP browser standard** (`document.modelContext` API, formerly `navigator.modelContext`, or `toolname`/`tooldescription` HTML attributes). Do not submit general server-side MCP resources. (Follow [awesome-list standards](https://github.com/sindresorhus/awesome) for entry quality.)
 
 ## Maintainers
 
